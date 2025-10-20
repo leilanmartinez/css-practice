@@ -9,5 +9,30 @@ h1 {
 }
 /* Start here by styling the main div section */
 .main {
+    background-color: rgba(255, 255, 255, 0.908);
+    font-size: 100px;
+    border: dotted rgb(255, 170, 0);
+    border-width: 20px;
+    padding: 20px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 100px;
     
+}
+.square:hover {
+    background-color: rgb(255, 212, 137);
+    border: 2px solid orange;
+    border-radius: 20px;
+    padding: 20px;
+}
+.square::after {
+    content: "??";
+}
+.square:active:after{
+    content: "☠";
+}
+
+#s7:active:after{
+    content: "👻";
 }
